@@ -5,7 +5,7 @@
 
 <br/>
 
-I am a Software Engineering student at NUST (Class of 2027) based in Pakistan, focused on building dynamic, high-performance web experiences and exploring the intersections of machine learning and security. 
+I am a Software Engineering student at NUST (Class of 2023) based in Pakistan, focused on building dynamic, high-performance web experiences and exploring the intersections of machine learning and security. 
 
 ### 🚀 About Me
 - 💻 **Full-Stack Developer:** 2+ years of experience delivering 60+ web projects to help businesses scale and reach wider audiences.
