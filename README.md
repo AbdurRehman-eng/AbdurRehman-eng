@@ -28,8 +28,8 @@ I am a Software Engineering student at NUST (Class of 2023) based in Pakistan, f
 
 ### 📈 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdurRehman-eng&show_icons=true&theme=radium" alt="AbdurRehman's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AbdurRehman-eng&show_icons=true&theme=radium&v=1" alt="AbdurRehman's GitHub Stats" />
   <br/>
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdurRehman-eng&theme=radium" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=AbdurRehman-eng&theme=radium" alt="GitHub Streak" />
 </div>
