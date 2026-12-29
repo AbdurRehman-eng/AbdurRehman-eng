@@ -1,75 +1,106 @@
-<div align="center">
-  <table>
-    <tr>
-      <td width="600" valign="middle">
-        <!-- The dynamic typing effect -->
-        <a href="https://github.com/AbdurRehman-eng">
-          <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3ECF8E&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+AbdurRehman!+%F0%9F%91%8B;Full-Stack+Web+Developer;Cybersecurity+%26+ML+Enthusiast" alt="Typing SVG" />
-        </a>
-      </td>
-      <td width="400" valign="middle">
-        <!-- A fresh, highly reliable developer GIF -->
-        <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="400" style="border-radius: 20px;" alt="Animated coding workspace GIF">
-      </td>
-    </tr>
-  </table>
-</div>
-<br/>
-
-## 👨🏻‍💻 What's Happening?
-
-- 👨‍🎓 I am a Software Engineering student at **NUST (Class of 2027)** based in Pakistan.
-<p></p>
-
-- 💻 **Full-Stack Developer:** 2+ years of experience delivering 60+ web projects to help businesses scale.
-<p></p>
-
-- 🛡️ **Security & AI:** Deeply interested in cybersecurity, cryptography, and machine learning (Coursera Andrew Ng certified).
-<p></p>
-
-- 🔬 **Recent Work:** Built a Private Blockchain from scratch for multiple domains using Hyperledger Fabric.
-<p></p>
-
-- 🔍 **AI Research:** Engineered a deepfake detection model (fair-genD) achieving 97% accuracy with a 0.98 AUROC.
-<p></p>
-
-- ⚡ **When I'm not coding:** You can usually find me playing football, hitting the snooker table, or reading contemporary Urdu fiction.
-
-</br>
-
-## 🧰 My Toolbox
-
-</br>
+<a href="https://github.com/AbdurRehman-eng">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Abd Ur Rehman: Full-Stack Engineer, Edge AI and TinyML builder, security and ML enthusiast" src="assets/hero-dark.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-    <img alt="Next.js" src="https://img.shields.io/badge/Next.js-050505?style=for-the-badge&logo=next.js&logoColor=white">
-    <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white">
-    <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white">
-    <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white">
-    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
-    <img alt="Three.js" src="https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white">
-    <img alt="Blender" src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white">
-    <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://komarev.com/ghpvc/?username=AbdurRehman-eng&label=profile%20views&color=3ECF8E&style=flat-square" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/AbdurRehman-eng?label=followers&style=flat-square&color=22d3ee" alt="Followers">
+  <img src="https://img.shields.io/badge/NUST-Software%20Engineering%20'27-a78bfa?style=flat-square" alt="NUST Software Engineering class of 2027">
 </p>
 
-</br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
+  <img alt="neofetch-style summary of Abd Ur Rehman with live GitHub stats" src="assets/terminal-dark.svg" width="100%">
+</picture>
 
-## 📈 My Stats
+## ⚡ Featured builds
 
-<div align="center">
-    <!-- Stable badges -->
-    <img src="https://komarev.com/ghpvc/?username=AbdurRehman-eng&label=Profile%20Views&color=3ECF8E&style=for-the-badge" alt="Profile Views" />
-    <a href="https://github.com/AbdurRehman-eng?tab=repositories">
-        <img src="https://img.shields.io/github/repos/AbdurRehman-eng?label=Repositories&style=for-the-badge&color=38B2AC" alt="GitHub Repos" />
-    </a>
-</div>
-<br/>
-<div align="center">
-    <!-- Single GitHub Activity Graph -->
-    <a href="https://github.com/AbdurRehman-eng">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdurRehman-eng&theme=github-dark&point=00000000&radius=16" alt="GitHub Activity Graph" width="80%">
-    </a>
-</div>
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/TaimoorAsad/Smart-Irrigation-IOT"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/smart-irrigation-dark.svg">
+        <img alt="Predictive Smart Irrigation: Edge AI soil moisture forecasting on ESP32" src="assets/cards/smart-irrigation-light.svg" width="100%">
+      </picture></a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/AbdurRehman-eng/WisdomTreeAcademy-DesktopApp"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/wisdom-tree-dark.svg">
+        <img alt="Wisdom Tree Academy: offline-first school management desktop app" src="assets/cards/wisdom-tree-light.svg" width="100%">
+      </picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/AbdurRehman-eng/Lyricist-backend"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/lyricist-dark.svg">
+        <img alt="Lyricist: lyrics search engine built from scratch" src="assets/cards/lyricist-light.svg" width="100%">
+      </picture></a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/AbdurRehman-eng/storemaker"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/storemaker-dark.svg">
+        <img alt="StoreMaker: e-commerce store builder in Go and Next.js" src="assets/cards/storemaker-light.svg" width="100%">
+      </picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/AbdurRehman-eng/3D-customizer-plugin-for-wordpress"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/3d-customizer-dark.svg">
+        <img alt="3D Product Customizer: WordPress plugin built on Three.js" src="assets/cards/3d-customizer-light.svg" width="100%">
+      </picture></a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/AbdurRehman-eng/videocall"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/videocall-dark.svg">
+        <img alt="Videocall: video calls with live, translated captions" src="assets/cards/videocall-light.svg" width="100%">
+      </picture></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://wisdom-tree-academy-desktop-app.vercel.app"><img src="https://img.shields.io/badge/demo-Wisdom%20Tree-3ECF8E?style=for-the-badge&logo=vercel&logoColor=white" alt="Wisdom Tree live demo"></a>
+  <a href="https://lyricist-frontend.vercel.app"><img src="https://img.shields.io/badge/demo-Lyricist-22d3ee?style=for-the-badge&logo=vercel&logoColor=white" alt="Lyricist live demo"></a>
+  <a href="https://videocall-blue.vercel.app"><img src="https://img.shields.io/badge/demo-Videocall-a78bfa?style=for-the-badge&logo=vercel&logoColor=white" alt="Videocall live demo"></a>
+</p>
+
+## 🛰️ Recently shipped
+
+<!-- recent:start -->
+- **[WisdomTreeAcademy-DesktopApp](https://github.com/AbdurRehman-eng/WisdomTreeAcademy-DesktopApp)** `JavaScript` · An offline-first school management and child diagnostic assessment ecosystem. Features… · [live](https://wisdom-tree-academy-desktop-app.vercel.app) · <sub>3mo ago</sub>
+- **[Lyricist-frontend](https://github.com/AbdurRehman-eng/Lyricist-frontend)** `JavaScript` · Frontend of the lyrics search engine · [live](https://lyricist-frontend.vercel.app) · <sub>6mo ago</sub>
+- **[Lyricist-backend](https://github.com/AbdurRehman-eng/Lyricist-backend)** `Python` · Backend of the song search by lyrics engine · <sub>6mo ago</sub>
+- **[nexus](https://github.com/AbdurRehman-eng/nexus)** `TypeScript` · A web app for developer collaboration · [live](https://nexus-delta-silk.vercel.app) · <sub>1y ago</sub>
+- **[videocall](https://github.com/AbdurRehman-eng/videocall)** `TypeScript` · A live video call app with captions and caption translation · [live](https://videocall-blue.vercel.app) · <sub>1y ago</sub>
+<!-- recent:end -->
+
+<sub>↑ This list updates itself every day from my latest pushes.</sub>
+
+## 🧰 Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,go,java,php&perline=12" alt="Languages"><br>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,threejs,electron,vite,flask&perline=12" alt="Frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,mongodb,arduino,blender,git,vercel&perline=12" alt="Data, hardware and tools">
+</p>
+
+## 📈 Contribution skyline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+  <img alt="3D contribution graph" src="profile-3d-contrib/profile-green-animate.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdurRehman-eng/AbdurRehman-eng/output/github-snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/AbdurRehman-eng/AbdurRehman-eng/output/github-snake.svg" width="100%">
+</picture>
+
+<p align="center"><sub>Everything above is generated by <a href="scripts/build.py">scripts/build.py</a> and refreshed daily by GitHub Actions.</sub></p>

@@ -1,0 +1,33 @@
+name: Build profile
+
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/build.yml"]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Generate assets and README sections
+        run: python scripts/build.py
+        env:
+          # Swap for a PAT secret to include private contributions.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USER_NAME: ${{ github.repository_owner }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets README.md
+          git diff --cached --quiet || (git commit -m "chore: refresh profile stats" && git push)

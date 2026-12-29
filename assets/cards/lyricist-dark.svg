@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-label="Lyricist: Lyrics search engine with its own inverted index, hybrid ranking, voice search and bigram spell correction, tuned to run on a 512 MB server.">
+<title>Lyricist: Lyrics search engine with its own inverted index, hybrid ranking, voice search and bigram spell correction, tuned to run on a 512 MB server.</title>
+
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ecf8e"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#3ecf8e" stop-opacity=".16"/><stop offset=".6" stop-color="#3ecf8e" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .t{font:800 23px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;fill:#e6edf3}
+  .kick{font:700 11.5px ui-monospace,SFMono-Regular,'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace;fill:#3ecf8e;letter-spacing:1.4px}
+  .desc{font:400 14.5px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif;fill:#8b949e}
+  .metric{font:700 13px ui-monospace,SFMono-Regular,'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace;fill:#f7b955}
+  .chip{font:600 11.5px ui-monospace,SFMono-Regular,'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace;fill:#8b949e}
+  .run{animation:run 6s linear infinite}
+  .arrow{animation:nudge 1.8s ease-in-out infinite}
+  @keyframes run{to{stroke-dashoffset:-1460}}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="478" height="248" rx="16" fill="#0d1117"/>
+<rect x="1" y="1" width="478" height="248" rx="16" fill="url(#glow)"/>
+<rect x="1" y="1" width="478" height="248" rx="16" fill="none" stroke="#1f2a33" stroke-width="1.5"/>
+<rect x="1" y="1" width="478" height="248" rx="16" fill="none" stroke="url(#g)" stroke-width="2"
+      stroke-dasharray="263 1197" class="run"/>
+<text x="28" y="40" class="kick">SEARCH ENGINE · FROM SCRATCH</text>
+<text x="28" y="74" class="t">Lyricist</text>
+<g class="arrow"><path d="M430 62l8 8-8 8M422 70h16" fill="none" stroke="#3ecf8e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="28" y="106" class="desc">Lyrics search engine with its own inverted index, hybrid</text><text x="28" y="127" class="desc">ranking, voice search and bigram spell correction, tuned</text><text x="28" y="148" class="desc">to run on a 512 MB server.</text>
+<text x="28" y="186" class="metric">▸ &lt; 40 MB memory footprint</text>
+<g transform="translate(28,204)"><rect width="62" height="24" rx="12" fill="#111821" stroke="#1f2a33"/><text x="31" y="16.5" text-anchor="middle" class="chip">Python</text></g><g transform="translate(98,204)"><rect width="55" height="24" rx="12" fill="#111821" stroke="#1f2a33"/><text x="28" y="16.5" text-anchor="middle" class="chip">Flask</text></g><g transform="translate(161,204)"><rect width="62" height="24" rx="12" fill="#111821" stroke="#1f2a33"/><text x="31" y="16.5" text-anchor="middle" class="chip">SQLite</text></g><g transform="translate(232,204)"><rect width="55" height="24" rx="12" fill="#111821" stroke="#1f2a33"/><text x="28" y="16.5" text-anchor="middle" class="chip">React</text></g>
+
+</svg>
