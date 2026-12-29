@@ -27,7 +27,7 @@ ASSETS = ROOT / "assets"
 README = ROOT / "README.md"
 
 # The look of the whole profile. One of: neural, synthwave, crt, editorial, blueprint, aurora, brutal
-STYLE = os.environ.get("PROFILE_STYLE", "neural")
+STYLE = os.environ.get("PROFILE_STYLE", "brutal")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render  # noqa: E402

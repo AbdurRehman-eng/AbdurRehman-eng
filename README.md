@@ -7,9 +7,9 @@
 </a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AbdurRehman-eng&label=profile%20views&color=3ECF8E&style=flat-square" alt="Profile views">
-  <img src="https://img.shields.io/github/followers/AbdurRehman-eng?label=followers&style=flat-square&color=22d3ee" alt="Followers">
-  <img src="https://img.shields.io/badge/NUST-Software%20Engineering%20'27-a78bfa?style=flat-square" alt="NUST Software Engineering class of 2027">
+  <img src="https://komarev.com/ghpvc/?username=AbdurRehman-eng&label=PROFILE%20VIEWS&color=ffde59&labelColor=111111&style=for-the-badge" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/AbdurRehman-eng?label=FOLLOWERS&style=for-the-badge&color=ff6ad5&labelColor=111111" alt="Followers">
+  <img src="https://img.shields.io/badge/NUST-SOFTWARE%20ENGINEERING%20'27-4d9dff?style=for-the-badge&labelColor=111111" alt="NUST Software Engineering class of 2027">
 </p>
 
 <picture>
@@ -66,9 +66,9 @@
 </table>
 
 <p align="center">
-  <a href="https://wisdom-tree-academy-desktop-app.vercel.app"><img src="https://img.shields.io/badge/demo-Wisdom%20Tree-3ECF8E?style=for-the-badge&logo=vercel&logoColor=white" alt="Wisdom Tree live demo"></a>
-  <a href="https://lyricist-frontend.vercel.app"><img src="https://img.shields.io/badge/demo-Lyricist-22d3ee?style=for-the-badge&logo=vercel&logoColor=white" alt="Lyricist live demo"></a>
-  <a href="https://videocall-blue.vercel.app"><img src="https://img.shields.io/badge/demo-Videocall-a78bfa?style=for-the-badge&logo=vercel&logoColor=white" alt="Videocall live demo"></a>
+  <a href="https://wisdom-tree-academy-desktop-app.vercel.app"><img src="https://img.shields.io/badge/LIVE-Wisdom%20Tree-ffde59?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111" alt="Wisdom Tree live demo"></a>
+  <a href="https://lyricist-frontend.vercel.app"><img src="https://img.shields.io/badge/LIVE-Lyricist-ff6ad5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111" alt="Lyricist live demo"></a>
+  <a href="https://videocall-blue.vercel.app"><img src="https://img.shields.io/badge/LIVE-Videocall-4d9dff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111" alt="Videocall live demo"></a>
 </p>
 
 ## 🛰️ Recently shipped
@@ -94,8 +94,8 @@
 ## 📈 Contribution skyline
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
-  <img alt="3D contribution graph" src="profile-3d-contrib/profile-green-animate.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
+  <img alt="3D contribution graph" src="profile-3d-contrib/profile-gitblock.svg" width="100%">
 </picture>
 
 <picture>
