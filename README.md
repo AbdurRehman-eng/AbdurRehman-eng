@@ -18,60 +18,63 @@
   <img alt="neofetch-style summary of Abd Ur Rehman with live GitHub stats" src="assets/terminal-dark.svg" width="100%">
 </picture>
 
-## ⚡ Featured builds
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/builds-dark.svg">
+  <img alt="Featured builds" src="assets/sections/builds-light.svg" width="100%">
+</picture>
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/TaimoorAsad/Smart-Irrigation-IOT"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/smart-irrigation-dark.svg">
-        <img alt="Predictive Smart Irrigation: Edge AI soil moisture forecasting on ESP32" src="assets/cards/smart-irrigation-light.svg" width="100%">
-      </picture></a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/AbdurRehman-eng/WisdomTreeAcademy-DesktopApp"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/wisdom-tree-dark.svg">
-        <img alt="Wisdom Tree Academy: offline-first school management desktop app" src="assets/cards/wisdom-tree-light.svg" width="100%">
-      </picture></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/AbdurRehman-eng/Lyricist-backend"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/lyricist-dark.svg">
-        <img alt="Lyricist: lyrics search engine built from scratch" src="assets/cards/lyricist-light.svg" width="100%">
-      </picture></a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/AbdurRehman-eng/storemaker"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/storemaker-dark.svg">
-        <img alt="StoreMaker: e-commerce store builder in Go and Next.js" src="assets/cards/storemaker-light.svg" width="100%">
-      </picture></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/AbdurRehman-eng/3D-customizer-plugin-for-wordpress"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/3d-customizer-dark.svg">
-        <img alt="3D Product Customizer: WordPress plugin built on Three.js" src="assets/cards/3d-customizer-light.svg" width="100%">
-      </picture></a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/AbdurRehman-eng/videocall"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/videocall-dark.svg">
-        <img alt="Videocall: video calls with live, translated captions" src="assets/cards/videocall-light.svg" width="100%">
-      </picture></a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/TaimoorAsad/Smart-Irrigation-IOT">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/explain/smart-irrigation-dark.svg">
+  <img alt="Predictive Smart Irrigation: animated explainer" src="assets/explain/smart-irrigation-light.svg" width="100%">
+</picture>
+</a>
+<p align="center"><a href="https://github.com/TaimoorAsad/Smart-Irrigation-IOT"><b>Repo</b></a></p>
 
-<p align="center">
-  <a href="https://wisdom-tree-academy-desktop-app.vercel.app"><img src="https://img.shields.io/badge/LIVE-Wisdom%20Tree-ffde59?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111" alt="Wisdom Tree live demo"></a>
-  <a href="https://lyricist-frontend.vercel.app"><img src="https://img.shields.io/badge/LIVE-Lyricist-ff6ad5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111" alt="Lyricist live demo"></a>
-  <a href="https://videocall-blue.vercel.app"><img src="https://img.shields.io/badge/LIVE-Videocall-4d9dff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111" alt="Videocall live demo"></a>
-</p>
+<a href="https://github.com/AbdurRehman-eng/WisdomTreeAcademy-DesktopApp">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/explain/wisdom-tree-dark.svg">
+  <img alt="Wisdom Tree Academy: animated explainer" src="assets/explain/wisdom-tree-light.svg" width="100%">
+</picture>
+</a>
+<p align="center"><a href="https://github.com/AbdurRehman-eng/WisdomTreeAcademy-DesktopApp"><b>Repo</b></a> · <a href="https://wisdom-tree-academy-desktop-app.vercel.app"><b>Live demo</b></a></p>
 
-## 🛰️ Recently shipped
+<a href="https://github.com/AbdurRehman-eng/Lyricist-backend">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/explain/lyricist-dark.svg">
+  <img alt="Lyricist: animated explainer" src="assets/explain/lyricist-light.svg" width="100%">
+</picture>
+</a>
+<p align="center"><a href="https://github.com/AbdurRehman-eng/Lyricist-backend"><b>Backend</b></a> · <a href="https://github.com/AbdurRehman-eng/Lyricist-frontend"><b>Frontend</b></a> · <a href="https://lyricist-frontend.vercel.app"><b>Live demo</b></a></p>
+
+<a href="https://github.com/AbdurRehman-eng/storemaker">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/explain/storemaker-dark.svg">
+  <img alt="StoreMaker: animated explainer" src="assets/explain/storemaker-light.svg" width="100%">
+</picture>
+</a>
+<p align="center"><a href="https://github.com/AbdurRehman-eng/storemaker"><b>Repo</b></a></p>
+
+<a href="https://github.com/AbdurRehman-eng/3D-customizer-plugin-for-wordpress">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/explain/3d-customizer-dark.svg">
+  <img alt="3D Product Customizer: animated explainer" src="assets/explain/3d-customizer-light.svg" width="100%">
+</picture>
+</a>
+<p align="center"><a href="https://github.com/AbdurRehman-eng/3D-customizer-plugin-for-wordpress"><b>Repo</b></a></p>
+
+<a href="https://github.com/AbdurRehman-eng/videocall">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/explain/videocall-dark.svg">
+  <img alt="Videocall: animated explainer" src="assets/explain/videocall-light.svg" width="100%">
+</picture>
+</a>
+<p align="center"><a href="https://github.com/AbdurRehman-eng/videocall"><b>Repo</b></a> · <a href="https://videocall-blue.vercel.app"><b>Live demo</b></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/recent-dark.svg">
+  <img alt="Recently shipped" src="assets/sections/recent-light.svg" width="100%">
+</picture>
 
 <!-- recent:start -->
 - **[WisdomTreeAcademy-DesktopApp](https://github.com/AbdurRehman-eng/WisdomTreeAcademy-DesktopApp)** `JavaScript` · An offline-first school management and child diagnostic assessment ecosystem. Features… · [live](https://wisdom-tree-academy-desktop-app.vercel.app) · <sub>3mo ago</sub>
@@ -83,7 +86,10 @@
 
 <sub>↑ This list updates itself every day from my latest pushes.</sub>
 
-## 🧰 Toolbox
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/toolbox-dark.svg">
+  <img alt="Toolbox" src="assets/sections/toolbox-light.svg" width="100%">
+</picture>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,go,java,php&perline=12" alt="Languages"><br>
@@ -91,7 +97,10 @@
   <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,mongodb,arduino,blender,git,vercel&perline=12" alt="Data, hardware and tools">
 </p>
 
-## 📈 Contribution skyline
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sections/skyline-dark.svg">
+  <img alt="Contribution skyline" src="assets/sections/skyline-light.svg" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">

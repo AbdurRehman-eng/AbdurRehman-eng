@@ -21,7 +21,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
 
 OUT = Path(__file__).resolve().parent / "fonts"
-TEXT = "".join(chr(c) for c in range(0x20, 0x7F)) + "·’‘“”—–…▸▌█→←↔✦°×⌁•│─┌┐└┘├┤"
+TEXT = "".join(chr(c) for c in range(0x20, 0x7F)) + "·’‘“”—–…▸▌█→←↔✦°×⌁•│─┌┐└┘├┤★■✓✕▶●"
 
 # key: (file, weight for variable fonts or None)
 FONTS = {

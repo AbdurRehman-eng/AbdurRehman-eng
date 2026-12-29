@@ -31,6 +31,7 @@ STYLE = os.environ.get("PROFILE_STYLE", "brutal")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render  # noqa: E402
+import explainers  # noqa: E402
 
 # Repos that never show up in "recently shipped".
 HIDE = re.compile(r"(^lab|lab\d*$|lab\d|assign|^task\d|hello-world|demo$|^softwareconstruction|^softconstruct)", re.I)
@@ -271,6 +272,13 @@ def render_style(name: str, stats: dict, out: Path) -> None:
         (out / f"terminal-{mode}.svg").write_text(render.terminal(S, t, stats), encoding="utf-8")
         for p in FEATURED:
             (out / "cards" / f"{p['slug']}-{mode}.svg").write_text(render.card(S, t, p), encoding="utf-8")
+        if name == "brutal":  # explainers and section headers are drawn in this style
+            (out / "explain").mkdir(exist_ok=True)
+            (out / "sections").mkdir(exist_ok=True)
+            for p in FEATURED:
+                (out / "explain" / f"{p['slug']}-{mode}.svg").write_text(explainers.EXPLAINERS[p["slug"]](t, p), encoding="utf-8")
+            for key, (title, sub) in explainers.SECTIONS.items():
+                (out / "sections" / f"{key}-{mode}.svg").write_text(explainers.section(t, title, sub), encoding="utf-8")
 
 
 def main() -> None:

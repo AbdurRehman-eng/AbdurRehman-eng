@@ -71,6 +71,11 @@ def wrap_px(s: str, key: str, size: float, max_w: float) -> list[str]:
     return lines + ([cur] if cur else [])
 
 
+def glyph(ch: str, key: str, fallback: str) -> str:
+    """ch if the embedded font has it, else a fallback it does have."""
+    return ch if ch in META[key]["widths"] else fallback
+
+
 def svg(w: int, h: int, body: str, title: str, fonts: tuple = ()) -> str:
     style = f"<style>{faces(*fonts)}</style>\n" if fonts else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
@@ -427,7 +432,7 @@ def hero_aurora(t, S):
 
 
 def hero_brutal(t, S):
-    ticker = "  ★  ".join(["FULL-STACK", "EDGE AI", "TINYML", "SECURITY", "60+ PROJECTS", "NUST ’27", "NEXT.JS", "PYTHON", "GO", "ESP32"]) + "  ★  "
+    ticker = "  •  ".join(["FULL-STACK", "EDGE AI", "TINYML", "SECURITY", "60+ PROJECTS", "NUST ’27", "NEXT.JS", "PYTHON", "GO", "ESP32"]) + "  •  "
     tw = text_w(ticker, "spacemono-bold", 20)
     star = " ".join(f"{(1060 + (66 if i % 2 == 0 else 50) * math.cos(math.pi * i / 10 - math.pi / 2)):.1f},{(120 + (66 if i % 2 == 0 else 50) * math.sin(math.pi * i / 10 - math.pi / 2)):.1f}" for i in range(20))
     sh, bd = t["shadow"], t["line"]
@@ -529,9 +534,9 @@ STYLES = {
         label="Neo-brutalist", blurb="Thick borders, hard shadows, bouncy stickers and a tilted marquee (Archivo Black + Space Mono).",
         hero=hero_brutal, fonts=dict(title="archivo", body="spacemono", mono="spacemono", monob="spacemono-bold"),
         card=dict(radius=0, fx="none", border="thick", shadow="hard"), term=dict(radius=0, chrome="brutal"),
-        dark=dict(bg0="#141414", bg1="#141414", line="#f5f5f5", shadow="#ffde59", box="#1f1f1f", ink_on_box="#f5f5f5", strip="#ffde59", tick="#111111",
+        dark=dict(bg0="#141414", bg1="#141414", line="#f5f5f5", shadow="#ffde59", box="#1f1f1f", ink_on_box="#f5f5f5", strip="#ffde59", tick="#111111", soil="#3b3122", leaf="#3ddc84",
                   panel="#1f1f1f", panel2="#2a2a2a", border="#f5f5f5", text="#f5f5f5", muted="#bdbdbd", faint="#3a3a3a", dot="#2a2a2a", a1="#ffde59", a2="#ff6ad5", a3="#4d9dff", warn="#ffde59"),
-        light=dict(bg0="#fff4d6", bg1="#fff4d6", line="#111111", shadow="#111111", box="#ffffff", ink_on_box="#111111", strip="#111111", tick="#ffde59", key="#111111",
+        light=dict(bg0="#fff4d6", bg1="#fff4d6", line="#111111", shadow="#111111", box="#ffffff", ink_on_box="#111111", strip="#111111", tick="#ffde59", soil="#e9cf98", leaf="#2fbf71", key="#111111",
                    panel="#ffffff", panel2="#fff4d6", border="#111111", text="#111111", muted="#444444", faint="#dddddd", dot="#f0dfae", a1="#ffde59", a2="#ff6ad5", a3="#4d9dff", warn="#c2410c"),
     ),
 }
@@ -586,7 +591,7 @@ def chrome(S, t, Wd, Hd, title):
                 f'<text x="30" y="26" class="cap">THE PROFILE</text><text x="{Wd - 30}" y="26" text-anchor="end" class="cap">UPDATED {dt.date.today():%d %b %Y}</text>')
     if kind == "brutal":
         return (f'<rect x="3" y="3" width="{Wd - 6 - 10}" height="36" fill="{t["a1"]}" stroke="{t["border"]}" stroke-width="4"/>'
-                f'<text x="20" y="27" class="cap" style="fill:#111;font-weight:700">■ ■ ■  {esc(title.upper())}</text>')
+                "".join(f'<rect x="{18 + i * 16}" y="15" width="10" height="10" fill="#111"/>' for i in range(3)) + f'<text x="72" y="27" class="cap" style="fill:#111;font-weight:700">{esc(title.upper())}</text>')
     # crt
     return f'<text x="24" y="28" class="cap">{esc(title)}</text><line x1="20" x2="{Wd - 20}" y1="38" y2="38" stroke="{t["border"]}"/>'
 
@@ -791,6 +796,6 @@ def card(S, t, p):
 <text x="28" y="78" class="t">{esc(title)}</text>
 <g class="arrow"><path d="M{Wd - 50} 62l8 8-8 8M{Wd - 58} 70h16" fill="none" stroke="{t['a1'] if f['title'] != 'archivo' else t['text']}" stroke-width="2.4" stroke-linecap="{'square' if r == 0 else 'round'}" stroke-linejoin="{'miter' if r == 0 else 'round'}"/></g>
 {desc}
-<text x="28" y="{Hd - 64}" class="metric">▸ {esc(p['metric'])}</text>
+<text x="28" y="{Hd - 64}" class="metric">{glyph('▸', f['monob'], '→')} {esc(p['metric'])}</text>
 {''.join(chips)}"""
     return svg(480, 250, body, f"{p['title']}: {p['desc']}", tuple(dict.fromkeys([f["title"], f["body"], f["mono"], f["monob"]])))
